@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="DesignSurface">
+    <option name="filePathToZoomLevelMap">
+      <map>
+        <entry key="..\:/Anka/weather_app-main/app/src/main/res/drawable/bg_circle_dark.xml" value="0.10989583333333333" />
+        <entry key="..\:/Anka/weather_app-main/app/src/main/res/drawable/bg_glass_card.xml" value="0.21614583333333334" />
+        <entry key="..\:/Anka/weather_app-main/app/src/main/res/drawable/bg_glass_panel.xml" value="0.21614583333333334" />
+        <entry key="..\:/Anka/weather_app-main/app/src/main/res/drawable/bg_glass_panel_dark.xml" value="0.10989583333333333" />
+        <entry key="..\:/Anka/weather_app-main/app/src/main/res/drawable/bg_glass_panel_large.xml" value="0.10989583333333333" />
+        <entry key="..\:/Anka/weather_app-main/app/src/main/res/drawable/bg_gradient_midnight.xml" value="0.10989583333333333" />
+        <entry key="..\:/Anka/weather_app-main/app/src/main/res/drawable/bg_gradient_sky.xml" value="0.21614583333333334" />
+        <entry key="..\:/Anka/weather_app-main/app/src/main/res/drawable/bg_rain_night.xml" value="0.10989583333333333" />
+        <entry key="..\:/Anka/weather_app-main/app/src/main/res/drawable/bg_rounded_chip.xml" value="0.10989583333333333" />
+        <entry key="..\:/Anka/weather_app-main/app/src/main/res/drawable/ic_detail_chance.xml" value="0.21614583333333334" />
+        <entry key="..\:/Anka/weather_app-main/app/src/main/res/drawable/ic_detail_dir.xml" value="0.21614583333333334" />
+        <entry key="..\:/Anka/weather_app-main/app/src/main/res/drawable/ic_detail_humidity.xml" value="0.21614583333333334" />
+        <entry key="..\:/Anka/weather_app-main/app/src/main/res/drawable/ic_detail_prec.xml" value="0.21614583333333334" />
+        <entry key="..\:/Anka/weather_app-main/app/src/main/res/drawable/ic_detail_uv.xml" value="0.21614583333333334" />
+        <entry key="..\:/Anka/weather_app-main/app/src/main/res/drawable/ic_detail_vis.xml" value="0.21614583333333334" />
+        <entry key="..\:/Anka/weather_app-main/app/src/main/res/drawable/ic_detail_wind.xml" value="0.21614583333333334" />
+        <entry key="..\:/Anka/weather_app-main/app/src/main/res/drawable/ic_weather_chance.xml" value="0.10989583333333333" />
+        <entry key="..\:/Anka/weather_app-main/app/src/main/res/drawable/ic_weather_humidity.xml" value="0.10989583333333333" />
+        <entry key="..\:/Anka/weather_app-main/app/src/main/res/drawable/ic_weather_wind.xml" value="0.10989583333333333" />
+        <entry key="..\:/Anka/weather_app-main/app/src/main/res/layout/activity_main.xml" value="0.12771739130434784" />
+        <entry key="..\:/Anka/weather_app-main/app/src/main/res/layout/activity_search.xml" value="0.1" />
+        <entry key="..\:/Anka/weather_app-main/app/src/main/res/layout/item_location.xml" value="0.1" />
+        <entry key="..\:/project_android/retrofit/app/src/main/res/drawable/bg_card_glass.xml" value="0.14322916666666666" />
+        <entry key="..\:/project_android/retrofit/app/src/main/res/drawable/bg_circle_dark.xml" value="0.14322916666666666" />
+        <entry key="..\:/project_android/retrofit/app/src/main/res/drawable/bg_circle_red.xml" value="0.14322916666666666" />
+        <entry key="..\:/project_android/retrofit/app/src/main/res/drawable/bg_circle_white.xml" value="0.14322916666666666" />
+        <entry key="..\:/project_android/retrofit/app/src/main/res/drawable/bg_glass_card.xml" value="0.14322916666666666" />
+        <entry key="..\:/project_android/retrofit/app/src/main/res/drawable/bg_gradient.xml" value="0.14322916666666666" />
+        <entry key="..\:/project_android/retrofit/app/src/main/res/drawable/bg_gradient_primary.xml" value="0.14322916666666666" />
+        <entry key="..\:/project_android/retrofit/app/src/main/res/drawable/bg_item_rounded.xml" value="0.14322916666666666" />
+        <entry key="..\:/project_android/retrofit/app/src/main/res/drawable/bg_nothing_card.xml" value="0.14322916666666666" />
+        <entry key="..\:/project_android/retrofit/app/src/main/res/drawable/bg_nothing_input.xml" value="0.26614583333333336" />
+        <entry key="..\:/project_android/retrofit/app/src/main/res/drawable/bg_rounded_top.xml" value="0.14322916666666666" />
+        <entry key="..\:/project_android/retrofit/app/src/main/res/drawable/ic_refresh.xml" value="0.14322916666666666" />
+        <entry key="..\:/project_android/retrofit/app/src/main/res/drawable/ic_search_icon.xml" value="0.14322916666666666" />
+        <entry key="..\:/project_android/retrofit/app/src/main/res/layout/activity_main.xml" value="0.2" />
+        <entry key="..\:/project_android/retrofit/app/src/main/res/layout/activity_search.xml" value="0.12708333333333333" />
+        <entry key="..\:/project_android/retrofit/app/src/main/res/layout/activity_weather.xml" value="0.136" />
+        <entry key="..\:/project_android/retrofit/app/src/main/res/layout/fragment_first.xml" value="0.12708333333333333" />
+        <entry key="..\:/project_android/retrofit/app/src/main/res/layout/fragment_second.xml" value="0.12708333333333333" />
+        <entry key="..\:/project_android/retrofit/app/src/main/res/layout/item_daily_forecast.xml" value="0.264" />
+        <entry key="..\:/project_android/retrofit/app/src/main/res/layout/item_location.xml" value="0.24456521739130435" />
+        <entry key="..\:/project_android/retrofit/app/src/main/res/layout/item_weather_hour.xml" value="0.24456521739130435" />
+        <entry key="..\:/project_android/retrofit/app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml" value="0.26614583333333336" />
+        <entry key="..\:/project_android/retrofit/app/src/main/res/mipmap-anydpi-v26/ic_launcher_round.xml" value="0.26614583333333336" />
+      </map>
+    </option>
+  </component>
+  <component name="ProjectRootManager" version="2" languageLevel="JDK_11" default="true" project-jdk-name="Android Studio default JDK" project-jdk-type="JavaSDK">
+    <output url="file://$PROJECT_DIR$/build/classes" />
+  </component>
+  <component name="ProjectType">
+    <option name="id" value="Android" />
+  </component>
+</project>

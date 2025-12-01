@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="rain_night_start">#0F2027</color> <color name="rain_night_mid">#203A43</color>   <color name="rain_night_end">#2C5364</color>   <color name="glass_panel_bg">#1AFFFFFF</color>     <color name="glass_panel_border">#33FFFFFF</color> <color name="text_primary">#FFFFFF</color>      <color name="text_secondary">#B3FFFFFF</color>  <color name="accent_blue">#4FC3F7</color>       <color name="accent_warning">#FF6B6B</color>    <color name="nothing_black">#000000</color>
+    <color name="nothing_white">#FFFFFF</color>
+    <color name="nothing_red">@color/accent_warning</color>
+
+    <color name="nothing_dark_gray">@color/glass_panel_bg</color>
+    <color name="nothing_gray_text">@color/text_secondary</color>
+    <color name="nothing_divider">@color/glass_panel_border</color>
+
+    <color name="sky_primary">@color/rain_night_start</color>
+    <color name="sky_dark">@color/rain_night_end</color>
+    <color name="glass_bg">@color/glass_panel_bg</color>
+    <color name="glass_border">@color/glass_panel_border</color>
+
+    <color name="midnight_start">@color/rain_night_start</color>
+    <color name="midnight_end">@color/rain_night_end</color>
+    <color name="glass_dark_bg">@color/glass_panel_bg</color>
+    <color name="glass_border_light">@color/glass_panel_border</color>
+
+    <color name="purple_200">@color/accent_blue</color>
+    <color name="purple_500">@color/rain_night_mid</color>
+    <color name="purple_700">@color/rain_night_start</color>
+    <color name="teal_200">@color/accent_blue</color>
+    <color name="teal_700">@color/rain_night_mid</color>
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+</resources>
